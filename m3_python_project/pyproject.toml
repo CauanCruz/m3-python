@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "m3-python"
+version = "0.1.0"
+description = "Utilitários simples para o Projeto M3 (UNIVALI)"
+readme = "README.md"
+authors = [
+  { name="Cauan" }
+]
+license = { text="MIT" }
+dependencies = []
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+]
